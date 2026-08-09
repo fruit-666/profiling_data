@@ -77,6 +77,8 @@ playground/
 # build data
 examples/*/*.html
 examples/*/*.csv
+runtime/*.csv
+runtime/*.html
 docs/
 docsrc/_build/
 docsrc/source/pages/api/_autosummary/
